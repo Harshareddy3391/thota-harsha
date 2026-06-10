@@ -1,0 +1,35 @@
+{
+  "name": "portfolio-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern React portfolio for frontend developer.",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"No test command configured yet\"",
+    "lint": "eslint ./src --ext .jsx"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^3.11.0",
+    "aos": "^3.0.0-beta.6",
+    "bootstrap": "^5.3.2",
+    "framer-motion": "^11.0.0",
+    "react": "^18.3.1",
+    "react-bootstrap": "^2.9.0",
+    "react-dom": "^18.3.1",
+    "react-icons": "^4.11.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.2",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react": "^7.33.2",
+    "vite": "^8.0.0"
+  },
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "not op_mini all"
+  ]
+}
